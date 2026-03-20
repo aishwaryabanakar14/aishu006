@@ -1,0 +1,49 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+/* Header styling */
+header {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+}
+
+/* Navigation links */
+nav a {
+    color: yellow;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: white;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+    background-color: white;
+}
+
+/* Headings */
+h2 {
+    color: darkgreen;
+}
+
+/* Paragraph */
+p {
+    font-size: 16px;
+    color: black;
+}
+
+/* Images */
+img {
+    width: 300px;
+    margin: 10px;
+    border: 2px solid black;
+}
